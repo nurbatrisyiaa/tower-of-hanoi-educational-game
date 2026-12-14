@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+game_history.json
+game_history.tmp
+.venv/
+
